@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1036605964824",
+    "project_id": "bridgeschools-18642",
+    "storage_bucket": "bridgeschools-18642.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036605964824:android:ac7e0087127fb03cb2796d",
+        "android_client_info": {
+          "package_name": "com.example.bridgeschools_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxsjLWVerMjrju4IrKmGctTPJ8xeFPti8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

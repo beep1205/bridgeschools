@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "bridgeschools-18642",
+          "appId": "1:1036605964824:android:ac7e0087127fb03cb2796d",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "bridgeschools-18642",
+          "configurations": {
+            "android": "1:1036605964824:android:ac7e0087127fb03cb2796d",
+            "ios": "1:1036605964824:ios:2fa27019efa983d8b2796d",
+            "macos": "1:1036605964824:ios:2fa27019efa983d8b2796d",
+            "web": "1:1036605964824:web:5a95649f33d79177b2796d",
+            "windows": "1:1036605964824:web:789dfe9766db803cb2796d"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
